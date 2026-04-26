@@ -1,0 +1,17 @@
+C:\Users\Franz\source\repos\LibraryManagementSystem\bin\Debug\LibraryManagementSystem.exe.config
+C:\Users\Franz\source\repos\LibraryManagementSystem\bin\Debug\LibraryManagementSystem.exe
+C:\Users\Franz\source\repos\LibraryManagementSystem\bin\Debug\LibraryManagementSystem.pdb
+C:\Users\Franz\source\repos\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.csproj.AssemblyReference.cache
+C:\Users\Franz\source\repos\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.Form1.resources
+C:\Users\Franz\source\repos\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.Properties.Resources.resources
+C:\Users\Franz\source\repos\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.csproj.GenerateResource.cache
+C:\Users\Franz\source\repos\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\Franz\source\repos\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.exe
+C:\Users\Franz\source\repos\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.pdb
+C:\Users\Franz\source\repos\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.exe.config
+C:\Users\Franz\source\repos\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.FORMS.BarrowerBookForm.resources
+C:\Users\Franz\source\repos\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.FORMS.BarrowersInfoForm.resources
+C:\Users\Franz\source\repos\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.FORMS.BookForm.resources
+C:\Users\Franz\source\repos\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.FORMS.ControlBarrowerForm.resources
+C:\Users\Franz\source\repos\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.FORMS.ControlBookForm.resources
+C:\Users\Franz\source\repos\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.FORMS.LoansForm.resources

@@ -1,0 +1,395 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4366B225-401F-4E6B-99BB-EE601B95301C}|LibraryManagementSystem.csproj|c:\\users\\franz\\source\\repos\\librarymanagementsystem\\dto\\loaddisplay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4366B225-401F-4E6B-99BB-EE601B95301C}|LibraryManagementSystem.csproj|solutionrelative:dto\\loaddisplay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4366B225-401F-4E6B-99BB-EE601B95301C}|LibraryManagementSystem.csproj|C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\dto\\librarystatistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4366B225-401F-4E6B-99BB-EE601B95301C}|LibraryManagementSystem.csproj|solutionrelative:dto\\librarystatistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4366B225-401F-4E6B-99BB-EE601B95301C}|LibraryManagementSystem.csproj|C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\data\\libraryrepos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4366B225-401F-4E6B-99BB-EE601B95301C}|LibraryManagementSystem.csproj|solutionrelative:data\\libraryrepos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4366B225-401F-4E6B-99BB-EE601B95301C}|LibraryManagementSystem.csproj|C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\data\\datastore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4366B225-401F-4E6B-99BB-EE601B95301C}|LibraryManagementSystem.csproj|solutionrelative:data\\datastore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4366B225-401F-4E6B-99BB-EE601B95301C}|LibraryManagementSystem.csproj|C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\forms\\loansform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4366B225-401F-4E6B-99BB-EE601B95301C}|LibraryManagementSystem.csproj|solutionrelative:forms\\loansform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4366B225-401F-4E6B-99BB-EE601B95301C}|LibraryManagementSystem.csproj|C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\forms\\loansform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4366B225-401F-4E6B-99BB-EE601B95301C}|LibraryManagementSystem.csproj|solutionrelative:forms\\loansform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4366B225-401F-4E6B-99BB-EE601B95301C}|LibraryManagementSystem.csproj|C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\forms\\barrowerbookform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4366B225-401F-4E6B-99BB-EE601B95301C}|LibraryManagementSystem.csproj|solutionrelative:forms\\barrowerbookform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4366B225-401F-4E6B-99BB-EE601B95301C}|LibraryManagementSystem.csproj|C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\forms\\controlbarrowerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4366B225-401F-4E6B-99BB-EE601B95301C}|LibraryManagementSystem.csproj|solutionrelative:forms\\controlbarrowerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4366B225-401F-4E6B-99BB-EE601B95301C}|LibraryManagementSystem.csproj|C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\forms\\controlbookform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4366B225-401F-4E6B-99BB-EE601B95301C}|LibraryManagementSystem.csproj|solutionrelative:forms\\controlbookform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4366B225-401F-4E6B-99BB-EE601B95301C}|LibraryManagementSystem.csproj|C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\forms\\bookform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4366B225-401F-4E6B-99BB-EE601B95301C}|LibraryManagementSystem.csproj|solutionrelative:forms\\bookform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4366B225-401F-4E6B-99BB-EE601B95301C}|LibraryManagementSystem.csproj|C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\models\\bookinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4366B225-401F-4E6B-99BB-EE601B95301C}|LibraryManagementSystem.csproj|solutionrelative:models\\bookinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4366B225-401F-4E6B-99BB-EE601B95301C}|LibraryManagementSystem.csproj|C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\forms\\controlbookform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4366B225-401F-4E6B-99BB-EE601B95301C}|LibraryManagementSystem.csproj|solutionrelative:forms\\controlbookform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4366B225-401F-4E6B-99BB-EE601B95301C}|LibraryManagementSystem.csproj|C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\forms\\controlbarrowerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4366B225-401F-4E6B-99BB-EE601B95301C}|LibraryManagementSystem.csproj|solutionrelative:forms\\controlbarrowerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4366B225-401F-4E6B-99BB-EE601B95301C}|LibraryManagementSystem.csproj|C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\forms\\bookform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4366B225-401F-4E6B-99BB-EE601B95301C}|LibraryManagementSystem.csproj|solutionrelative:forms\\bookform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4366B225-401F-4E6B-99BB-EE601B95301C}|LibraryManagementSystem.csproj|C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\forms\\barrowersinfoform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4366B225-401F-4E6B-99BB-EE601B95301C}|LibraryManagementSystem.csproj|solutionrelative:forms\\barrowersinfoform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4366B225-401F-4E6B-99BB-EE601B95301C}|LibraryManagementSystem.csproj|C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\forms\\barrowersinfoform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4366B225-401F-4E6B-99BB-EE601B95301C}|LibraryManagementSystem.csproj|solutionrelative:forms\\barrowersinfoform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4366B225-401F-4E6B-99BB-EE601B95301C}|LibraryManagementSystem.csproj|C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\forms\\barrowerbookform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4366B225-401F-4E6B-99BB-EE601B95301C}|LibraryManagementSystem.csproj|solutionrelative:forms\\barrowerbookform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4366B225-401F-4E6B-99BB-EE601B95301C}|LibraryManagementSystem.csproj|C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\models\\loaninfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4366B225-401F-4E6B-99BB-EE601B95301C}|LibraryManagementSystem.csproj|solutionrelative:models\\loaninfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4366B225-401F-4E6B-99BB-EE601B95301C}|LibraryManagementSystem.csproj|C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4366B225-401F-4E6B-99BB-EE601B95301C}|LibraryManagementSystem.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4366B225-401F-4E6B-99BB-EE601B95301C}|LibraryManagementSystem.csproj|C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4366B225-401F-4E6B-99BB-EE601B95301C}|LibraryManagementSystem.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4366B225-401F-4E6B-99BB-EE601B95301C}|LibraryManagementSystem.csproj|C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\forms\\barrowerbookform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4366B225-401F-4E6B-99BB-EE601B95301C}|LibraryManagementSystem.csproj|solutionrelative:forms\\barrowerbookform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4366B225-401F-4E6B-99BB-EE601B95301C}|LibraryManagementSystem.csproj|C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\models\\borrowerinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4366B225-401F-4E6B-99BB-EE601B95301C}|LibraryManagementSystem.csproj|solutionrelative:models\\borrowerinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4366B225-401F-4E6B-99BB-EE601B95301C}|LibraryManagementSystem.csproj|C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\forms\\loansform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4366B225-401F-4E6B-99BB-EE601B95301C}|LibraryManagementSystem.csproj|solutionrelative:forms\\loansform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ControlBookForm.cs",
+              "DocumentMoniker": "C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\FORMS\\ControlBookForm.cs",
+              "RelativeDocumentMoniker": "FORMS\\ControlBookForm.cs",
+              "ToolTip": "C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\FORMS\\ControlBookForm.cs",
+              "RelativeToolTip": "FORMS\\ControlBookForm.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAgwEsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T16:25:57.11Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoansForm.cs",
+              "DocumentMoniker": "C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\FORMS\\LoansForm.cs",
+              "RelativeDocumentMoniker": "FORMS\\LoansForm.cs",
+              "ToolTip": "C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\FORMS\\LoansForm.cs",
+              "RelativeToolTip": "FORMS\\LoansForm.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAA/wHIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T12:44:08.977Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoansForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\FORMS\\LoansForm.cs",
+              "RelativeDocumentMoniker": "FORMS\\LoansForm.cs",
+              "ToolTip": "C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\FORMS\\LoansForm.cs [Design]",
+              "RelativeToolTip": "FORMS\\LoansForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T12:45:52.002Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "BarrowerBookForm.cs",
+              "DocumentMoniker": "C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\FORMS\\BarrowerBookForm.cs",
+              "RelativeDocumentMoniker": "FORMS\\BarrowerBookForm.cs",
+              "ToolTip": "C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\FORMS\\BarrowerBookForm.cs",
+              "RelativeToolTip": "FORMS\\BarrowerBookForm.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAowFkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T12:45:05.91Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BarrowerBookForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\FORMS\\BarrowerBookForm.cs",
+              "RelativeDocumentMoniker": "FORMS\\BarrowerBookForm.cs",
+              "ToolTip": "C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\FORMS\\BarrowerBookForm.cs [Design]",
+              "RelativeToolTip": "FORMS\\BarrowerBookForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T06:22:47.522Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoadDisplay.cs",
+              "DocumentMoniker": "C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\DTO\\LoadDisplay.cs",
+              "RelativeDocumentMoniker": "DTO\\LoadDisplay.cs",
+              "ToolTip": "C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\DTO\\LoadDisplay.cs",
+              "RelativeToolTip": "DTO\\LoadDisplay.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T17:19:29.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LibraryStatistics.cs",
+              "DocumentMoniker": "C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\DTO\\LibraryStatistics.cs",
+              "RelativeDocumentMoniker": "DTO\\LibraryStatistics.cs",
+              "ToolTip": "C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\DTO\\LibraryStatistics.cs",
+              "RelativeToolTip": "DTO\\LibraryStatistics.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T17:19:27.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LibraryRepos.cs",
+              "DocumentMoniker": "C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\Data\\LibraryRepos.cs",
+              "RelativeDocumentMoniker": "Data\\LibraryRepos.cs",
+              "ToolTip": "C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\Data\\LibraryRepos.cs",
+              "RelativeToolTip": "Data\\LibraryRepos.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAFMAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T17:18:49.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DataStore.cs",
+              "DocumentMoniker": "C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\Data\\DataStore.cs",
+              "RelativeDocumentMoniker": "Data\\DataStore.cs",
+              "ToolTip": "C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\Data\\DataStore.cs",
+              "RelativeToolTip": "Data\\DataStore.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwDQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T17:19:01.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ControlBarrowerForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\FORMS\\ControlBarrowerForm.cs",
+              "RelativeDocumentMoniker": "FORMS\\ControlBarrowerForm.cs",
+              "ToolTip": "C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\FORMS\\ControlBarrowerForm.cs [Design]",
+              "RelativeToolTip": "FORMS\\ControlBarrowerForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T12:56:57.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ControlBookForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\FORMS\\ControlBookForm.cs",
+              "RelativeDocumentMoniker": "FORMS\\ControlBookForm.cs",
+              "ToolTip": "C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\FORMS\\ControlBookForm.cs [Design]",
+              "RelativeToolTip": "FORMS\\ControlBookForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T17:06:49.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BookForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\FORMS\\BookForm.cs",
+              "RelativeDocumentMoniker": "FORMS\\BookForm.cs",
+              "ToolTip": "C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\FORMS\\BookForm.cs [Design]",
+              "RelativeToolTip": "FORMS\\BookForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T12:48:01.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BookInfo.cs",
+              "DocumentMoniker": "C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\MODELS\\BookInfo.cs",
+              "RelativeDocumentMoniker": "MODELS\\BookInfo.cs",
+              "ToolTip": "C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\MODELS\\BookInfo.cs",
+              "RelativeToolTip": "MODELS\\BookInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T06:39:46.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ControlBarrowerForm.cs",
+              "DocumentMoniker": "C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\FORMS\\ControlBarrowerForm.cs",
+              "RelativeDocumentMoniker": "FORMS\\ControlBarrowerForm.cs",
+              "ToolTip": "C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\FORMS\\ControlBarrowerForm.cs",
+              "RelativeToolTip": "FORMS\\ControlBarrowerForm.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAQwCIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T17:12:40.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BookForm.cs",
+              "DocumentMoniker": "C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\FORMS\\BookForm.cs",
+              "RelativeDocumentMoniker": "FORMS\\BookForm.cs",
+              "ToolTip": "C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\FORMS\\BookForm.cs",
+              "RelativeToolTip": "FORMS\\BookForm.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAkwF0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T16:25:28.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BarrowersInfoForm.cs",
+              "DocumentMoniker": "C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\FORMS\\BarrowersInfoForm.cs",
+              "RelativeDocumentMoniker": "FORMS\\BarrowersInfoForm.cs",
+              "ToolTip": "C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\FORMS\\BarrowersInfoForm.cs",
+              "RelativeToolTip": "FORMS\\BarrowersInfoForm.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAwwBUAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T17:12:27.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BarrowersInfoForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\FORMS\\BarrowersInfoForm.cs",
+              "RelativeDocumentMoniker": "FORMS\\BarrowersInfoForm.cs",
+              "ToolTip": "C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\FORMS\\BarrowersInfoForm.cs [Design]",
+              "RelativeToolTip": "FORMS\\BarrowersInfoForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T12:48:03.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LoanInfo.cs",
+              "DocumentMoniker": "C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\MODELS\\LoanInfo.cs",
+              "RelativeDocumentMoniker": "MODELS\\LoanInfo.cs",
+              "ToolTip": "C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\MODELS\\LoanInfo.cs",
+              "RelativeToolTip": "MODELS\\LoanInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T16:57:05.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwB4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T03:13:19.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T03:22:17.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "BarrowerBookForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\FORMS\\BarrowerBookForm.Designer.cs",
+              "RelativeDocumentMoniker": "FORMS\\BarrowerBookForm.Designer.cs",
+              "ToolTip": "C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\FORMS\\BarrowerBookForm.Designer.cs",
+              "RelativeToolTip": "FORMS\\BarrowerBookForm.Designer.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAiwIsAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T17:01:09.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "BorrowerInfo.cs",
+              "DocumentMoniker": "C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\MODELS\\BorrowerInfo.cs",
+              "RelativeDocumentMoniker": "MODELS\\BorrowerInfo.cs",
+              "ToolTip": "C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\MODELS\\BorrowerInfo.cs",
+              "RelativeToolTip": "MODELS\\BorrowerInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T06:22:18.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "LoansForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\FORMS\\LoansForm.Designer.cs",
+              "RelativeDocumentMoniker": "FORMS\\LoansForm.Designer.cs",
+              "ToolTip": "C:\\Users\\Franz\\source\\repos\\LibraryManagementSystem\\FORMS\\LoansForm.Designer.cs",
+              "RelativeToolTip": "FORMS\\LoansForm.Designer.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAADgv1UAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T17:01:49.305Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
